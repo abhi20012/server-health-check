@@ -30,4 +30,5 @@ check() {
 
 check Disk "$disk" "$DISK_LIMIT"
 check Memory "$mem" "$MEM_LIMIT"
+log "INFO Uptime: $(uptime -p)"
 exit $status
